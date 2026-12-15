@@ -1,0 +1,7 @@
+# ascending_graphics 0.48.0 -> ascending_time 0.5.1 (default features)
+# -> bytey / mmap_bytey -> bytey_derive / mmap_bytey_derive, which use
+# `#![feature(proc_macro_diagnostic)]`. Allow unstable features for just those
+# two proc-macro crates so the example builds on stable Rust.
+# Remove this if you build with a nightly toolchain.
+[env]
+RUSTC_BOOTSTRAP = "bytey_derive,mmap_bytey_derive"

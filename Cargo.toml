@@ -1,0 +1,21 @@
+[package]
+name = "ascending-map-example"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.94"
+publish = false
+
+[dependencies]
+# AscendingGraphics re-exports wgpu, winit, camera, time and image (feature
+# `crate_passthru`, on by default), so we use those re-exports to guarantee
+# matching versions instead of depending on the crates directly.
+graphics = { package = "ascending_graphics", version = "=0.48.0" }
+# Tiny executor to block on the async device creation.
+pollster = "0.4"
+
+[profile.dev]
+opt-level = 1
+
+# Shader/atlas/image code is much faster with optimised dependencies.
+[profile.dev.package."*"]
+opt-level = 3
