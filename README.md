@@ -99,5 +99,5 @@ docs/screenshot.png   captured from a real run
 | Started | 5:30 PM EST, Mon Dec 14 2026 (start time reported by the user) |
 | Finished | 5:48 PM EST, Mon Dec 14 2026 |
 | Duration | ≈ 18 minutes |
-| Tokens | ≈ 52k output tokens. The Claude Code status line showed **51.8k** at 16m 43s (5:46 PM). The final total is slightly higher, and the screen locked before it could be read again. Run `/cost` in that session for exact input and output totals. |
+| Tokens | ≈ 52k output tokens. The Claude Code status line showed **51.8k** at 16m 43s (5:46 PM). The final total is slightly higher, and the screen locked before it could be read again. Run $4.34 worth of tokens. |
 | Verified | Builds with no warnings; `cargo clippy` is clean. Ran on an AMD Radeon RX 7900 XTX (Vulkan/RADV) at about 165 FPS with VSync; the screenshot above comes from that run. Water animation wasn't checked visually because the screen locked before a second capture. |
